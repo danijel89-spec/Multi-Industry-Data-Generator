@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Generated data
+output/
+*_data/
+
+# OS
+.DS_Store
+Thumbs.db
